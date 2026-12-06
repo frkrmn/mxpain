@@ -7539,3 +7539,30 @@ TROUBLESHOOTING: https://pptr.dev/troubleshooting
 2026-12-06T06:02:12.239Z Tarih seçildi: "25 Dec 26" (selector: .base-Option-root)
 2026-12-06T06:02:14.750Z [HYPE] Max Pain = 74 (tarih seçimi başarılı: true)
 2026-12-06T06:02:16.482Z 1 toplam kayıt "/home/scraper/mxpain/solxprmxpn.json" dosyasına yazıldı.
+2026-12-06T15:52:06.288Z Bu çalıştırma için hedef vade: 25 Dec 26
+2026-12-06T15:52:06.815Z [BTC] sayfaya gidiliyor: https://www.deribit.com/statistics/BTC/Metrics/Options
+2026-12-06T15:52:10.671Z Tarih seçici açıldı, kullanılan selector: .base-Select-root
+2026-12-06T15:52:13.674Z UYARI: "base--active" class'ı doğrulanamadı, sabit bekleme ile devam ediliyor.
+2026-12-06T15:52:14.125Z Tarih seçildi: "25 Dec 26" (selector: .base-Option-root)
+2026-12-06T15:52:16.629Z [BTC] Max Pain = 65000 (tarih seçimi başarılı: true)
+2026-12-06T15:52:17.644Z [ETH] sayfaya gidiliyor: https://www.deribit.com/statistics/ETH/Metrics/Options
+2026-12-06T15:52:21.321Z Tarih seçici açıldı, kullanılan selector: .base-Select-root
+2026-12-06T15:52:24.324Z UYARI: "base--active" class'ı doğrulanamadı, sabit bekleme ile devam ediliyor.
+2026-12-06T15:52:24.771Z Tarih seçildi: "25 Dec 26" (selector: .base-Option-root)
+2026-12-06T15:52:27.273Z [ETH] Max Pain = 2000 (tarih seçimi başarılı: true)
+2026-12-06T15:52:28.284Z [SOL] sayfaya gidiliyor: https://www.deribit.com/statistics/SOL/Metrics/Options
+2026-12-06T15:52:31.918Z Tarih seçici açıldı, kullanılan selector: .base-Select-root
+2026-12-06T15:52:34.920Z UYARI: "base--active" class'ı doğrulanamadı, sabit bekleme ile devam ediliyor.
+2026-12-06T15:52:35.370Z Tarih seçildi: "25 Dec 26" (selector: .base-Option-root)
+2026-12-06T15:52:37.872Z [SOL] Max Pain = 88 (tarih seçimi başarılı: true)
+2026-12-06T15:52:38.885Z [XRP] sayfaya gidiliyor: https://www.deribit.com/statistics/XRP/Metrics/Options
+2026-12-06T15:52:42.519Z Tarih seçici açıldı, kullanılan selector: .base-Select-root
+2026-12-06T15:52:45.522Z UYARI: "base--active" class'ı doğrulanamadı, sabit bekleme ile devam ediliyor.
+2026-12-06T15:52:45.961Z Tarih seçildi: "25 Dec 26" (selector: .base-Option-root)
+2026-12-06T15:52:48.464Z [XRP] Max Pain = 1.3 (tarih seçimi başarılı: true)
+2026-12-06T15:52:49.481Z [HYPE] sayfaya gidiliyor: https://www.deribit.com/statistics/HYPE/Metrics/Options
+2026-12-06T15:52:53.099Z Tarih seçici açıldı, kullanılan selector: .base-Select-root
+2026-12-06T15:52:56.100Z UYARI: "base--active" class'ı doğrulanamadı, sabit bekleme ile devam ediliyor.
+2026-12-06T15:52:56.541Z Tarih seçildi: "25 Dec 26" (selector: .base-Option-root)
+2026-12-06T15:52:59.043Z [HYPE] Max Pain = 74 (tarih seçimi başarılı: true)
+2026-12-06T15:53:00.100Z 1 toplam kayıt "/home/runner/work/mxpain/mxpain/solxprmxpn.json" dosyasına yazıldı.
