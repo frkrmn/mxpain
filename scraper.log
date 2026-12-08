@@ -7620,3 +7620,24 @@ TROUBLESHOOTING: https://pptr.dev/troubleshooting
 2026-12-07T20:01:47.934Z Tarih seçildi: "25 Dec 26" (selector: .base-Option-root)
 2026-12-07T20:01:50.436Z [HYPE] Max Pain = 74 (tarih seçimi başarılı: true)
 2026-12-07T20:01:51.550Z 1 toplam kayıt "/home/runner/work/mxpain/mxpain/solxprmxpn.json" dosyasına yazıldı.
+2026-12-08T06:00:05.149Z Bu çalıştırma için hedef vade: 25 Dec 26
+2026-12-08T06:00:07.893Z [BTC] sayfaya gidiliyor: https://www.deribit.com/statistics/BTC/Metrics/Options
+2026-12-08T06:00:42.049Z Tarih seçici açıldı, kullanılan selector: [class*="base-Select-root"]
+2026-12-08T06:00:45.064Z UYARI: "base--active" class'ı doğrulanamadı, sabit bekleme ile devam ediliyor.
+2026-12-08T06:00:46.331Z Tarih seçildi: "25 Dec 26" (selector: .base-Option-root)
+2026-12-08T06:00:48.838Z [BTC] Max Pain = 65000 (tarih seçimi başarılı: true)
+2026-12-08T06:00:49.945Z [ETH] sayfaya gidiliyor: https://www.deribit.com/statistics/ETH/Metrics/Options
+2026-12-08T06:01:28.513Z UYARI: Tarih seçici butonu bulunamadı/açılamadı.
+2026-12-08T06:01:31.033Z [ETH] UYARI: Max Pain değeri sayfada bulunamadı.
+2026-12-08T06:01:32.086Z [SOL] sayfaya gidiliyor: https://www.deribit.com/statistics/SOL/Metrics/Options
+2026-12-08T06:01:57.275Z Tarih seçici açıldı, kullanılan selector: [class*="base-Select-root"]
+2026-12-08T06:02:00.402Z UYARI: "base--active" class'ı doğrulanamadı, sabit bekleme ile devam ediliyor.
+2026-12-08T06:02:02.494Z Tarih seçildi: "25 Dec 26" (selector: .base-Option-root)
+2026-12-08T06:02:05.019Z [SOL] Max Pain = 84 (tarih seçimi başarılı: true)
+2026-12-08T06:02:06.095Z [XRP] sayfaya gidiliyor: https://www.deribit.com/statistics/XRP/Metrics/Options
+2026-12-08T06:02:45.800Z UYARI: Tarih seçici butonu bulunamadı/açılamadı.
+2026-12-08T06:02:48.350Z [XRP] UYARI: Max Pain değeri sayfada bulunamadı.
+2026-12-08T06:02:49.484Z [HYPE] sayfaya gidiliyor: https://www.deribit.com/statistics/HYPE/Metrics/Options
+2026-12-08T06:03:31.680Z UYARI: Tarih seçici butonu bulunamadı/açılamadı.
+2026-12-08T06:03:34.187Z [HYPE] UYARI: Max Pain değeri sayfada bulunamadı.
+2026-12-08T06:03:36.454Z 1 toplam kayıt "/home/scraper/mxpain/solxprmxpn.json" dosyasına yazıldı.
