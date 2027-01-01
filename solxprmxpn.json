@@ -1,56 +1,56 @@
 [
   {
-    "run_timestamp_utc": "2026-12-31T14:47:40.152Z",
-    "target_expiry_label": "25 Dec 26",
+    "run_timestamp_utc": "2027-01-01T06:00:05.108Z",
+    "target_expiry_label": "29 Jan 27",
     "results": [
       {
         "symbol": "BTC",
         "url": "https://www.deribit.com/statistics/BTC/Metrics/Options",
-        "target_expiry_label": "25 Dec 26",
-        "scraped_at_utc": "2026-12-31T14:47:40.626Z",
-        "max_pain_raw_text": "Max Pain Price $62,000.00",
-        "max_pain_value": 62000,
+        "target_expiry_label": "29 Jan 27",
+        "scraped_at_utc": "2027-01-01T06:00:08.107Z",
+        "max_pain_raw_text": "Max Pain Price $52,000.00",
+        "max_pain_value": 52000,
         "date_selection_succeeded": true,
         "error": null
       },
       {
         "symbol": "ETH",
         "url": "https://www.deribit.com/statistics/ETH/Metrics/Options",
-        "target_expiry_label": "25 Dec 26",
-        "scraped_at_utc": "2026-12-31T14:47:51.668Z",
-        "max_pain_raw_text": "Max Pain Price $1,900.00",
-        "max_pain_value": 1900,
+        "target_expiry_label": "29 Jan 27",
+        "scraped_at_utc": "2027-01-01T06:00:41.055Z",
+        "max_pain_raw_text": "Max Pain Price $1,700.00",
+        "max_pain_value": 1700,
         "date_selection_succeeded": true,
         "error": null
       },
       {
         "symbol": "SOL",
         "url": "https://www.deribit.com/statistics/SOL/Metrics/Options",
-        "target_expiry_label": "25 Dec 26",
-        "scraped_at_utc": "2026-12-31T14:48:02.242Z",
-        "max_pain_raw_text": null,
-        "max_pain_value": null,
-        "date_selection_succeeded": false,
+        "target_expiry_label": "29 Jan 27",
+        "scraped_at_utc": "2027-01-01T06:01:09.103Z",
+        "max_pain_raw_text": "Max Pain Price $64.00",
+        "max_pain_value": 64,
+        "date_selection_succeeded": true,
         "error": null
       },
       {
         "symbol": "XRP",
         "url": "https://www.deribit.com/statistics/XRP/Metrics/Options",
-        "target_expiry_label": "25 Dec 26",
-        "scraped_at_utc": "2026-12-31T14:48:12.932Z",
-        "max_pain_raw_text": null,
-        "max_pain_value": null,
-        "date_selection_succeeded": false,
+        "target_expiry_label": "29 Jan 27",
+        "scraped_at_utc": "2027-01-01T06:01:31.900Z",
+        "max_pain_raw_text": "Max Pain Price $0.82",
+        "max_pain_value": 0.82,
+        "date_selection_succeeded": true,
         "error": null
       },
       {
         "symbol": "HYPE",
         "url": "https://www.deribit.com/statistics/HYPE/Metrics/Options",
-        "target_expiry_label": "25 Dec 26",
-        "scraped_at_utc": "2026-12-31T14:48:23.531Z",
-        "max_pain_raw_text": null,
-        "max_pain_value": null,
-        "date_selection_succeeded": false,
+        "target_expiry_label": "29 Jan 27",
+        "scraped_at_utc": "2027-01-01T06:01:59.755Z",
+        "max_pain_raw_text": "Max Pain Price $66.00",
+        "max_pain_value": 66,
+        "date_selection_succeeded": true,
         "error": null
       }
     ]
